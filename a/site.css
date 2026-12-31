@@ -67,6 +67,25 @@ h3{font-size:18px;margin-top:22px}
 .calc output b{font-size:30px;line-height:1.1;color:#fff}
 .pts{max-width:420px;margin-top:14px;font-variant-numeric:tabular-nums}
 .pts td{padding:9px 0}
+.shots{overflow-x:auto;background:linear-gradient(var(--sun) 0 120px,#fff 120px)}
+.shots>div{display:flex;gap:16px;width:max-content;margin:0 auto;padding:0 20px 44px}
+.shots img{display:block;width:clamp(172px,21vw,212px);height:auto;border-radius:20px;box-shadow:0 8px 22px rgba(27,42,74,.18)}
+.facts{margin-top:16px}
+.facts tbody th{width:180px;font:700 18px/1.4 T,system-ui,sans-serif;padding-block:13px}
+.facts tbody td{padding-block:13px}
+.facts td:last-child,.facts th:last-child{width:84px;text-align:end;font-variant-numeric:tabular-nums}
+.facts tbody td:last-child{font-weight:700}
+.text .fine{color:var(--mute);font-size:15.5px}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin-top:20px}
+.plans>div{border:2px solid var(--ink);border-radius:18px;padding:22px 24px}
+.plans .plus{background:var(--night);border-color:var(--night);color:#fff}
+.plans h3{font-size:22px;margin:0}
+.plans ul,.list ul{list-style:none;margin:10px 0 0;padding:0}
+.plans li{padding:9px 0;border-top:1px solid var(--line)}
+.plans li:first-child{border-top:0}
+.plans .plus li{border-color:rgba(255,255,255,.18)}
+.plans .plus li:last-child{font-weight:700;color:var(--sun)}
+.list li{padding:12px 0;border-top:1px solid var(--line);max-width:66ch}
 footer{margin-top:56px;padding-block:24px 40px;color:var(--mute);font-size:15px;border-top:1px solid var(--line)}
 footer nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px}
 @media(max-width:640px){
@@ -82,3 +101,4 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px}
 .years .yrs{order:-1;align-self:center;width:98px;height:13px;margin:0 10px 0 0}
 .hub a{grid-template-columns:1fr}
 }
+@media(max-width:560px){.facts,.facts tbody,.facts thead{display:block}.facts thead tr{display:flex;justify-content:space-between}.facts thead th:nth-child(2){position:absolute;clip-path:inset(50%)}.facts tbody tr{display:grid;grid-template-columns:1fr auto;padding:12px 0}.facts tbody th,.facts tbody td{padding:0;width:auto}.facts tbody td:nth-child(2){grid-column:1;grid-row:2;color:var(--mute);font-size:16px}.facts tbody td:last-child{grid-column:2;grid-row:1}}
